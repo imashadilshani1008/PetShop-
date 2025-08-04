@@ -1,0 +1,156 @@
+C:\Users\User\source\repos\aa\aa\bin\Debug\aa.exe
+C:\Users\User\source\repos\aa\aa\bin\Debug\aa.pdb
+C:\Users\User\source\repos\aa\aa\obj\Debug\aa.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\aa\aa\obj\Debug\aa.Admin.resources
+C:\Users\User\source\repos\aa\aa\obj\Debug\aa.Billing.resources
+C:\Users\User\source\repos\aa\aa\obj\Debug\aa.Dash.resources
+C:\Users\User\source\repos\aa\aa\obj\Debug\aa.Splash.resources
+C:\Users\User\source\repos\aa\aa\obj\Debug\aa.Login.resources
+C:\Users\User\source\repos\aa\aa\obj\Debug\aa.Products.resources
+C:\Users\User\source\repos\aa\aa\obj\Debug\aa.Properties.Resources.resources
+C:\Users\User\source\repos\aa\aa\obj\Debug\aa.csproj.GenerateResource.cache
+C:\Users\User\source\repos\aa\aa\obj\Debug\aa.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\aa\aa\obj\Debug\aa.exe
+C:\Users\User\source\repos\aa\aa\obj\Debug\aa.pdb
+C:\Users\User\Desktop\aa\aa\bin\Debug\aa.exe
+C:\Users\User\Desktop\aa\aa\bin\Debug\aa.pdb
+C:\Users\User\Desktop\aa\aa\obj\Debug\aa.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\aa\aa\obj\Debug\aa.Admin.resources
+C:\Users\User\Desktop\aa\aa\obj\Debug\aa.Billing.resources
+C:\Users\User\Desktop\aa\aa\obj\Debug\aa.Dash.resources
+C:\Users\User\Desktop\aa\aa\obj\Debug\aa.Splash.resources
+C:\Users\User\Desktop\aa\aa\obj\Debug\aa.Login.resources
+C:\Users\User\Desktop\aa\aa\obj\Debug\aa.Products.resources
+C:\Users\User\Desktop\aa\aa\obj\Debug\aa.Properties.Resources.resources
+C:\Users\User\Desktop\aa\aa\obj\Debug\aa.csproj.GenerateResource.cache
+C:\Users\User\Desktop\aa\aa\obj\Debug\aa.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\aa\aa\obj\Debug\aa.exe
+C:\Users\User\Desktop\aa\aa\obj\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy\aa\obj\Debug\aa.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\aa - Copy\aa\obj\Debug\aa.Admin.resources
+C:\Users\User\Desktop\aa - Copy\aa\obj\Debug\aa.Billing.resources
+C:\Users\User\Desktop\aa - Copy\aa\obj\Debug\aa.Dash.resources
+C:\Users\User\Desktop\aa - Copy\aa\obj\Debug\aa.Splash.resources
+C:\Users\User\Desktop\aa - Copy\aa\obj\Debug\aa.Login.resources
+C:\Users\User\Desktop\aa - Copy\aa\obj\Debug\aa.Products.resources
+C:\Users\User\Desktop\aa - Copy\aa\obj\Debug\aa.Properties.Resources.resources
+C:\Users\User\Desktop\aa - Copy\aa\obj\Debug\aa.csproj.GenerateResource.cache
+C:\Users\User\Desktop\aa - Copy\aa\obj\Debug\aa.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\aa - Copy\aa\obj\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy\aa\obj\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy\aa\bin\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy\aa\bin\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy\aa\obj\Debug\aa.Food.resources
+C:\Users\User\Desktop\aa - Copy - Copy\aa\bin\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy\aa\bin\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy - Copy\aa\obj\Debug\aa.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\aa - Copy - Copy\aa\obj\Debug\aa.Admin.resources
+C:\Users\User\Desktop\aa - Copy - Copy\aa\obj\Debug\aa.Billing.resources
+C:\Users\User\Desktop\aa - Copy - Copy\aa\obj\Debug\aa.Dash.resources
+C:\Users\User\Desktop\aa - Copy - Copy\aa\obj\Debug\aa.Food.resources
+C:\Users\User\Desktop\aa - Copy - Copy\aa\obj\Debug\aa.Splash.resources
+C:\Users\User\Desktop\aa - Copy - Copy\aa\obj\Debug\aa.Login.resources
+C:\Users\User\Desktop\aa - Copy - Copy\aa\obj\Debug\aa.Products.resources
+C:\Users\User\Desktop\aa - Copy - Copy\aa\obj\Debug\aa.Properties.Resources.resources
+C:\Users\User\Desktop\aa - Copy - Copy\aa\obj\Debug\aa.csproj.GenerateResource.cache
+C:\Users\User\Desktop\aa - Copy - Copy\aa\obj\Debug\aa.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\aa - Copy - Copy\aa\obj\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy\aa\obj\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\bin\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\bin\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\obj\Debug\aa.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\obj\Debug\aa.Admin.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\obj\Debug\aa.Billing.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\obj\Debug\aa.Dash.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\obj\Debug\aa.Food.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\obj\Debug\aa.Splash.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\obj\Debug\aa.Login.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\obj\Debug\aa.Products.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\obj\Debug\aa.Properties.Resources.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\obj\Debug\aa.csproj.GenerateResource.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\obj\Debug\aa.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\obj\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy - Copy\aa\obj\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\bin\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\bin\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.Admin.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.Billing.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.Dash.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.Food.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.Splash.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.Login.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.Products.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.Properties.Resources.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.csproj.GenerateResource.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy\aa\obj\Debug\aa.SalesReport.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\bin\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\bin\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.Admin.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.Billing.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.Dash.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.Food.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.frmTransactions.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.Splash.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.Login.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.Products.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.Properties.Resources.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.csproj.GenerateResource.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2)\aa\obj\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\bin\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\bin\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.Admin.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.Billing.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.Dash.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.Food.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.frmTransactions.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.Splash.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.Login.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.Products.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.Properties.Resources.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.csproj.GenerateResource.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy\aa\obj\Debug\aa.Sales.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\bin\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\bin\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.Admin.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.Billing.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.Dash.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.Food.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.Sales.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.frmTransactions.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.Splash.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.Login.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.Products.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.Properties.Resources.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.csproj.GenerateResource.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy\aa\obj\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\bin\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\bin\Debug\aa.pdb
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.Admin.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.Billing.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.Dash.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.Food.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.Sales.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.frmTransactions.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.Splash.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.Login.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.Products.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.Properties.Resources.resources
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.csproj.GenerateResource.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.exe
+C:\Users\User\Desktop\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\aa\obj\Debug\aa.pdb

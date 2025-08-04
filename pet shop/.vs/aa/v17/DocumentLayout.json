@@ -1,0 +1,315 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|c:\\users\\user\\desktop\\aa - copy - copy - copy - copy - copy (2) - copy - copy - copy\\aa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\dash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\dash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\dash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\dash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\splash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\splash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\dgvprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\dgvprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\salesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AABBA79-A0A7-47AC-A526-015AC250EA6E}|aa\\aa.csproj|solutionrelative:aa\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/DESKTOP_CC55MDR_SQLEXPRESS02/master/True/SqlTable/dbo.BillTbl.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Program.cs",
+              "RelativeDocumentMoniker": "aa\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Program.cs",
+              "RelativeToolTip": "aa\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T22:18:51.191Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Food.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Food.cs",
+              "RelativeDocumentMoniker": "aa\\Food.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Food.cs [Design]",
+              "RelativeToolTip": "aa\\Food.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T17:18:47.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Splash.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Splash.cs",
+              "RelativeDocumentMoniker": "aa\\Splash.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Splash.cs [Design]",
+              "RelativeToolTip": "aa\\Splash.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T17:18:45.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Admin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Admin.cs",
+              "RelativeDocumentMoniker": "aa\\Admin.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Admin.cs [Design]",
+              "RelativeToolTip": "aa\\Admin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-03T03:31:25.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dash.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Dash.cs",
+              "RelativeDocumentMoniker": "aa\\Dash.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Dash.cs [Design]",
+              "RelativeToolTip": "aa\\Dash.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-03T03:29:10.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Billing.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Billing.cs",
+              "RelativeDocumentMoniker": "aa\\Billing.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Billing.cs [Design]",
+              "RelativeToolTip": "aa\\Billing.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T12:09:45.215Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dash.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Dash.cs",
+              "RelativeDocumentMoniker": "aa\\Dash.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Dash.cs",
+              "RelativeToolTip": "aa\\Dash.cs",
+              "ViewState": "AQIAAC4AAAAAAAAAAAA4wEAAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T14:46:19.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Billing.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Billing.cs",
+              "RelativeDocumentMoniker": "aa\\Billing.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Billing.cs",
+              "RelativeToolTip": "aa\\Billing.cs",
+              "ViewState": "AQIAAG4BAAAAAAAAAAAUwHsBAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T12:11:12.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Login.cs",
+              "RelativeDocumentMoniker": "aa\\Login.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Login.cs [Design]",
+              "RelativeToolTip": "aa\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T21:59:30.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Sales.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Sales.cs",
+              "RelativeDocumentMoniker": "aa\\Sales.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Sales.cs [Design]",
+              "RelativeToolTip": "aa\\Sales.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T12:06:21.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Admin.cs",
+              "RelativeDocumentMoniker": "aa\\Admin.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Admin.cs",
+              "RelativeToolTip": "aa\\Admin.cs",
+              "ViewState": "AQIAALsAAAAAAAAAAAAEwM4AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T14:16:45.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Products.cs",
+              "RelativeDocumentMoniker": "aa\\Products.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Products.cs",
+              "RelativeToolTip": "aa\\Products.cs",
+              "ViewState": "AQIAAL8AAAAAAAAAAAAEwNAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T11:41:34.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Products.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Products.cs",
+              "RelativeDocumentMoniker": "aa\\Products.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Products.cs [Design]",
+              "RelativeToolTip": "aa\\Products.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T12:09:41.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Sales.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Sales.cs",
+              "RelativeDocumentMoniker": "aa\\Sales.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Sales.cs",
+              "RelativeToolTip": "aa\\Sales.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAAhwE0AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T12:24:15.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SalesReport.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\SalesReport.cs",
+              "RelativeDocumentMoniker": "aa\\SalesReport.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\SalesReport.cs [Design]",
+              "RelativeToolTip": "aa\\SalesReport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T12:28:33.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DGVPrinter.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\DGVPrinter.cs",
+              "RelativeDocumentMoniker": "aa\\DGVPrinter.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\DGVPrinter.cs",
+              "RelativeToolTip": "aa\\DGVPrinter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T15:58:19.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SalesReport.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\SalesReport.cs",
+              "RelativeDocumentMoniker": "aa\\SalesReport.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\SalesReport.cs",
+              "RelativeToolTip": "aa\\SalesReport.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAvwB8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T12:28:36.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Login.cs",
+              "RelativeDocumentMoniker": "aa\\Login.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\aa - Copy - Copy - Copy - Copy - Copy (2) - Copy - Copy - Copy\\aa\\Login.cs",
+              "RelativeToolTip": "aa\\Login.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAABIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T22:04:15.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "dbo.BillTbl [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/DESKTOP_CC55MDR_SQLEXPRESS02/master/True/SqlTable/dbo.BillTbl.sql",
+              "ToolTip": "dbo.BillTbl [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-06-02T12:14:53.366Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
